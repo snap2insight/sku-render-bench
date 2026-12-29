@@ -1,0 +1,21 @@
+# Tue Dec 29 03:44:38 UTC 2026 Tesla T4 ; wall seconds per reference incl. Blender start-up and mesh construction
+# image counts in this file are approximate (counted by timestamp); nominal views per reference: fcr/fflat/fmesh 55, fcrm/ccr 10-14 distinct, photo 14
+fcr 028400043793 images=55 seconds=6.5
+fcr 028400310543 images=59 seconds=6.3
+fcr 028400517980-sl0002-0 images=65 seconds=6.3
+fflat 028400043793 images=55 seconds=5.7
+fflat 028400310543 images=67 seconds=5.8
+fflat 028400517980-sl0002-0 images=64 seconds=5.8
+fcrm 028400043793 images=13 seconds=3.6
+fcrm 028400310543 images=26 seconds=3.7
+fcrm 028400517980-sl0002-0 images=19 seconds=3.6
+ccr 028400043793 images=13 seconds=16.4
+ccr 028400310543 images=15 seconds=18.1
+ccr 028400517980-sl0002-0 images=13 seconds=13.8
+fmesh 028400043793 images=55 seconds=4.4
+fmesh 028400310543 images=84 seconds=4.5
+fmesh 028400517980-sl0002-0 images=66 seconds=4.5
+photo 028400043793 images=14 seconds=20.0
+photo 028400310543 images=15 seconds=20.9
+photo 028400517980-sl0002-0 images=15 seconds=16.5
+done

@@ -1,0 +1,3 @@
+classes with a product name: 181 / 190
+V_fcr seeds 3, error rate 15.5%: no matching reference 0.0% | same product, other size 24.1% | same brand, other product 46.3% | other brand 25.4% | unnamed 4.2%
+V_realall seeds 3, error rate 3.6%: no matching reference 0.0% | same product, other size 34.5% | same brand, other product 50.5% | other brand 12.0% | unnamed 3.0%

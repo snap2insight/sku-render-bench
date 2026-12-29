@@ -1,0 +1,55 @@
+python train.py --name A_ccr14 --sources ccr@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_ccr14 --sources ccr@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_ccr14 --sources ccr@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_fcr214 --sources fcr2@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_fcr214 --sources fcr2@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_fcr214 --sources fcr2@14 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_fcr_real1 --sources fcr,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_fcr_real1 --sources fcr,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_fcr_real1 --sources fcr,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_fcr_real5 --sources fcr,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_fcr_real5 --sources fcr,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_fcr_real5 --sources fcr,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_fcr --sources fcr --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_fcr --sources fcr --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_fcr --sources fcr --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_fflat --sources fflat --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_fflat --sources fflat --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_fflat --sources fflat --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_paste --sources paste --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_paste --sources paste --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_paste --sources paste --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_real1 --sources real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_real1 --sources real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_real1 --sources real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_real5 --sources real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_real5 --sources real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_real5 --sources real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_realall --sources real:all --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_realall --sources real:all --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_realall --sources real:all --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name A_thumb --sources thumb --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final
+python train.py --name A_thumb --sources thumb --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final
+python train.py --name A_thumb --sources thumb --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final
+python train.py --name B05_fcr_lb --sources fcr2 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name B06_flat_lb --sources fflat2 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name C01_fcr3_lb --sources fcr3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name C02_fcr3 --sources fcr3 --arch dinov3_vits16 --iters 2000 --lr 5e-05
+python train.py --name C03_bulge3_lb --sources fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name C04_mix3_lb --sources fcr3,fflat3,fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name C05_fcr3_lb_noflip --sources fcr3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --hflip 0.0 --vflip 0.0 --rot90 0.0 --letterbox
+python train.py --name C06_fcr3_lb_r336 --sources fcr3 --arch dinov3_vits16 --iters 2000 --res 336 --lr 5e-05 --letterbox
+python train.py --name C07_mix3_lb_shelf --sources fcr3,fflat3,fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name C08_fcr3_lb_crop --sources fcr3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --rrc_min 0.35 --letterbox
+python train.py --name D01_turn_lb --sources fturn --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name D02_cr_turn_lb --sources fcr3,fturn --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name D03_all4_lb --sources fcr3,fflat3,fbulge3,fturn --arch dinov3_vits16 --iters 2000 --lr 5e-05 --letterbox
+python train.py --name P_mix3_real1 --sources fcr3,fflat3,fbulge3,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3_real1 --sources fcr3,fflat3,fbulge3,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3_real1 --sources fcr3,fflat3,fbulge3,real:1 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3_real5 --sources fcr3,fflat3,fbulge3,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3_real5 --sources fcr3,fflat3,fbulge3,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3_real5 --sources fcr3,fflat3,fbulge3,real:5 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3 --sources fcr3,fflat3,fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3 --sources fcr3,fflat3,fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 1 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
+python train.py --name P_mix3 --sources fcr3,fflat3,fbulge3 --arch dinov3_vits16 --iters 2000 --lr 5e-05 --seed 2 --final --nbr_p 0.5 --occ_p 0.3 --tag_p 0.3 --lowres_p 0.3 --letterbox
